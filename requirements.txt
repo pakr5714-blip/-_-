@@ -1,0 +1,15 @@
+langchain
+langchain-anthropic
+langchain-community
+langchain-chroma
+chromadb
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+pandas
+openpyxl
+reportlab
+pypdf
+python-dotenv
+requests
+streamlit
